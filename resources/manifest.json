@@ -1,9 +1,9 @@
 {
-    "resources/bots.json": "0f93d15e7551c4e616602922b25e0339b90261781907faa4028e7aabb1cc2501",
-    "resources/bundles/24284c5e792a39c9ba2b86858c141b33ddd60c911785e3ed2a6becf3a7bddd73.pyd": {
+    "resources/bots.json": "b73d721051d6856afa1bfea8173cd560ca181b56d5b64cb8d173ee5b9107e9b5",
+    "resources/bundles/b3d0578782ad236889a782bf53b9072921f4b468fe2e67dfb0f40366ee02c3c3.pyd": {
         "requires": "2.0.0",
-        "sha256": "24284c5e792a39c9ba2b86858c141b33ddd60c911785e3ed2a6becf3a7bddd73",
-        "url": "https://raw.githubusercontent.com/tcadamson/IMAGINATION/76229290f56ad50b957581adb94dba69150cf0d0/bundle.cp314-win_amd64.pyd"
+        "sha256": "b3d0578782ad236889a782bf53b9072921f4b468fe2e67dfb0f40366ee02c3c3",
+        "url": "https://raw.githubusercontent.com/tcadamson/IMAGINATION/e2a8ad233ce4958c251973881db105f6bac9f77e/bundle.cp314-win_amd64.pyd"
     },
     "resources/presets.default.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
 }
